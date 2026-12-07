@@ -194,7 +194,7 @@ def build(sessions, now):
         "PRODID:-//data-course//sessions//FA",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
-        "X-WR-CALNAME:دورهٔ مهندسی داده و هوش مصنوعی",
+        "X-WR-CALNAME:دوره‌ی مهندسی داده و هوش مصنوعی",
         "X-WR-TIMEZONE:Asia/Tehran",
         "REFRESH-INTERVAL;VALUE=DURATION:PT1H",
         "X-PUBLISHED-TTL:PT1H",

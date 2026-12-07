@@ -9,10 +9,10 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>دورهٔ رایگان مهندسی داده و هوش مصنوعی</title>
+    <title>دوره‌ی رایگان مهندسی داده و هوش مصنوعی</title>
     <meta
       name="description"
-      content="دورهٔ رایگان و آنلاین مهندسی داده و هوش مصنوعی. فرم را پر کنید تا در تلگرام با شما در تماس باشیم."
+      content="دوره‌ی رایگان و آنلاین مهندسی داده و هوش مصنوعی. فرم را پر کنید تا در تلگرام با شما در تماس باشیم."
     />
     <meta name="theme-color" content="#f7f3ed" />
 
@@ -905,7 +905,7 @@
 
     <header class="nav" id="top">
       <div class="nav-inner">
-        <a class="nav-brand" href="#top">دورهٔ داده و هوش مصنوعی</a>
+        <a class="nav-brand" href="#top">دوره‌ی داده و هوش مصنوعی</a>
         <button
           type="button"
           class="nav-toggle"
@@ -943,7 +943,7 @@
           <span>آنلاین</span>
         </div>
 
-        <p class="eyebrow">دورهٔ رایگان مهندسی داده و هوش مصنوعی</p>
+        <p class="eyebrow">دوره‌ی رایگان مهندسی داده و هوش مصنوعی</p>
         <h1>مهندسی داده و مهندسی هوش مصنوعی، <span class="accent">رایگان</span>.</h1>
         <p class="lead">
           این دوره رایگان‌ه و قراره به صورت آنلاین برگزار شه. برای این‌که اطلاعاتی
@@ -1275,7 +1275,7 @@
           }
         });
 
-        // Tiny self-check for the body builder — visit ?selftest to run it.
+        // Tiny self-check for the body builder - visit ?selftest to run it.
         if (location.search.indexOf("selftest") !== -1) {
           var b = buildBody({ name: "a", phone: "1", telegram: "@t", goal: "", status: ["دانشجو"], otherText: "x" });
           var esc = ENTRY.status.replace(/\./g, "\\.");
@@ -1289,7 +1289,7 @@
 
       // Mentors & participants are rendered from data/mentors.json and
       // data/participants.json so anyone
-      // can add themselves with a one-line Pull Request — no HTML needed.
+      // can add themselves with a one-line Pull Request - no HTML needed.
       (function () {
         var COMING = "به‌زودی";
         function initials(name) {
@@ -1709,7 +1709,7 @@
               var isToday = cur === today.month && day === today.day ? " today" : "";
               if (s) {
                 var num = (s.type || "").replace("جلسه", "").trim();
-                h += '<div class="cal-cell has' + isToday + '" title="' + esc((s.type ? s.type + " — " : "") + (s.title || "")) +
+                h += '<div class="cal-cell has' + isToday + '" title="' + esc((s.type ? s.type + " - " : "") + (s.title || "")) +
                   '">' + toFa(day) + '<span class="cal-badge">ج' + num + "</span></div>";
               } else {
                 h += '<div class="cal-cell day' + isToday + '">' + toFa(day) + "</div>";
